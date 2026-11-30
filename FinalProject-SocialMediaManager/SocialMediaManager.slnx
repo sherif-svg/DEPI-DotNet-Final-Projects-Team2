@@ -6,4 +6,5 @@
     <Project Path="src/SocialMediaManager.Infrastructure/SocialMediaManager.Infrastructure.csproj" />
     <Project Path="src/SocialMediaManager.Web/SocialMediaManager.Web.csproj" />
   </Folder>
+  <Project Path="SocialMediaManager.AI.Tests/SocialMediaManager.AI.Tests.csproj" Id="2eeac430-7259-4fa2-89d3-504da00683b5" />
 </Solution>
